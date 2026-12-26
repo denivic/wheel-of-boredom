@@ -72,32 +72,39 @@ The main process is in `src/main`, the interface in `src/renderer`, and the movi
 
 ## Frequently asked questions
 
-**Can I spin again if I don't like the result?**
+### Can I spin again if I don't like the result?
+
 Yes. The next movie is also bad.
 
-**Is there a filter for good movies?**
+### Is there a filter for good movies?
+
 The list has been filtered for good movies. They were removed.
 
-**How long does it take to see everything on the wheel?**
-About 37 spins. Watching all 882 movies takes considerably longer and is not recommended by anyone.
+### How long does it take to see everything on the wheel?
 
-**Who is this for?**
-People who have scrolled through a streaming service for 45 minutes and would like to be punished for it.
+About 37 spins for a total of 882 movies. If you have enough time to use this program to watch all movies in less than a year then **you have to stop being unemployed and get a job.**
 
-**Did the developer watch any of these?**
+### Who is this for?
+
+People who have scrolled through a streaming service for 45 minutes for a good movie but have failed to find anything to watch. Or people who are bored.
+
+### Did the developer watch any of these?
+
 Yes. He has asked not to discuss it.
 
-**Does the developer recommend any of the movies?**
+### Does the developer recommend any of the movies?
+
 No.
 
-**Is this program for me?**
+### Is this program for me?
+
 I don't know.
 
 - Are you bored?
-- Do you just want to spin a wheel because your brain is fried from endless scrolling or gambling and your dopamine receptors fried?
+- Do you just want to spin a wheel because your dopamine receptors are fried from endless scrolling or gambling or some other vice?
 - Do you genuinely have nothing better to do?
 
-If the answer was yes to any of these then the answer is maybe to your question.
+If the answer was yes to any of these then the answer is maybe to your question. Hope this helps.
 
 ## Data and credits
 
