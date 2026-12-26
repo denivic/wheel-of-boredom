@@ -84,6 +84,15 @@ About 37 spins. Watching all 882 movies takes considerably longer and is not rec
 **Who is this for?**
 People who have scrolled through a streaming service for 45 minutes and would like to be punished for it.
 
+**Did the developer watch any of these?**
+Yes. He has asked not to discuss it.
+
+**Does the developer recommend any of the movies?**
+No.
+
+**Is this program for me?**
+I don't know. Are you bored? Do you just want to spin a wheel because your brain is fried from endless scrolling or gambling? Do you genuinely have nothing better to do? Then sure it's for you
+
 ## Data and credits
 
 - Movie lists, compiled by two people who have suffered enough: [The Anti-Letterboxd 500](https://letterboxd.com/louferrigno/list/the-anti-letterboxd-500/) by louferrigno and [The Anti-Letterboxd 500 but it has the same rules as the Official Top 500](https://letterboxd.com/ur_mom_lol/list/the-anti-letterboxd-500-but-it-has-the-same/) by ur_mom_lol, merged without duplicates
