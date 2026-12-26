@@ -1,0 +1,42 @@
+name: Build
+
+# Runs by hand or for version tags.
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - name: End-to-end test
+        if: runner.os != 'Linux'
+        run: npm run test:e2e
+      - name: End-to-end test
+        if: runner.os == 'Linux'
+        run: xvfb-run -a npm run test:e2e
+      - run: npm run dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wheel-of-boredom-${{ runner.os }}
+          path: |
+            dist/*.dmg
+            dist/*.exe
+            dist/*.AppImage
+            dist/*.deb
