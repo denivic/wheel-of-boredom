@@ -91,15 +91,6 @@ Yes. He has asked not to discuss it.
 No.
 
 **Is this program for me?**
-I don't know. Are you bored? Do you just want to spin a wheel because your brain is fried from endless scrolling or gambling? Do you genuinely have nothing better to do? Then sure it's for you
-
-**Did the developer watch any of these?**
-Yes. He has asked not to discuss it.
-
-**Does the developer recommend any of the movies?**
-No.
-
-**Is this program for me?**
 I don't know.
 
 - Are you bored?
